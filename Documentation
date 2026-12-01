@@ -1,0 +1,10 @@
+1. File Selection — Let users choose individual files or folders to check.
+2. Checksum Generation — Calculate file hashes, such as SHA-256, to create unique integrity fingerprints.
+3. Baseline Creation — Save trusted checksums for future comparisons.
+4. Integrity Verification — Compare current checksums with saved values and report changes.
+5. Change Detection — Identify files that are modified, missing, or newly added.
+6. Detailed Results — Show each file’s status: unchanged, modified, missing, or new.
+7. Scan History — Keep records of past scans, including dates and results.
+8. Scheduled Scans — Allow users to run checks automatically at set times.
+9. Alerts and Notifications — Notify users when unexpected file changes are detected.
+10. Reports and Export — Generate summaries that users can view or export, for example as CSV or PDF.
